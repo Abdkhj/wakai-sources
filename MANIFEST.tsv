@@ -385,15 +385,6 @@ zlib	1:1.2.11.dfsg-2ubuntu9	zlib_1.2.11.dfsg.orig.tar.gz	370248	80c481411a4fe846
 zlib	1:1.2.11.dfsg-2ubuntu9.2	zlib_1.2.11.dfsg-2ubuntu9.2.debian.tar.xz	60140	5678d0b3d1e609297e5a3dedfcb3474bab1cafe82c0c29aec2cef01e49a88d39	http://archive.ubuntu.com/ubuntu/pool/main/z/zlib/zlib_1.2.11.dfsg-2ubuntu9.2.debian.tar.xz
 zlib	1:1.2.11.dfsg-2ubuntu9.2	zlib_1.2.11.dfsg-2ubuntu9.2.dsc	2649	ac50a5e5803c128eaef7eceda71fa13ffab3ed1e949008be244d8754d9c59e47	http://archive.ubuntu.com/ubuntu/pool/main/z/zlib/zlib_1.2.11.dfsg-2ubuntu9.2.dsc
 zlib	1:1.2.11.dfsg-2ubuntu9.2	zlib_1.2.11.dfsg.orig.tar.gz	370248	80c481411a4fe8463aeb8270149a0e80bb9eaf7da44132b6e16f2b5af01bc899	http://archive.ubuntu.com/ubuntu/pool/main/z/zlib/zlib_1.2.11.dfsg.orig.tar.gz
-ca-certificates	20260816ubuntu0.22.04.2				https://launchpad.net/ubuntu/+source/ca-certificates/20260816ubuntu0.22.04.2
-curl	7.81.0-1ubuntu1.30				https://launchpad.net/ubuntu/+source/curl/7.81.0-1ubuntu1.30
-cyrus-sasl2	2.1.27+dfsg2-3ubuntu1.2				https://launchpad.net/ubuntu/+source/cyrus-sasl2/2.1.27+dfsg2-3ubuntu1.2
-expat	2.4.7-1ubuntu0.9				https://launchpad.net/ubuntu/+source/expat/2.4.7-1ubuntu0.9
-libssh	0.9.6-2ubuntu0.22.04.8				https://launchpad.net/ubuntu/+source/libssh/0.9.6-2ubuntu0.22.04.8
-nghttp2	1.43.0-1ubuntu0.4				https://launchpad.net/ubuntu/+source/nghttp2/1.43.0-1ubuntu0.4
-openssl	3.0.2-0ubuntu1.30				https://launchpad.net/ubuntu/+source/openssl/3.0.2-0ubuntu1.30
-python3.10	3.10.12-1~22.04.18				https://launchpad.net/ubuntu/+source/python3.10/3.10.12-1~22.04.18
-sqlite3	3.37.2-2ubuntu0.8				https://launchpad.net/ubuntu/+source/sqlite3/3.37.2-2ubuntu0.8
 ca-certificates	20260816ubuntu0.22.04.2	ca-certificates_20260816ubuntu0.22.04.2.dsc	1878	6c4fcb892ce5f06f1414d9bf119a708c35dc91b4b34f912cf2a35d96843244eb	https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/ca-certificates/20260816ubuntu0.22.04.2/ca-certificates_20260816ubuntu0.22.04.2.dsc
 ca-certificates	20260816ubuntu0.22.04.2	ca-certificates_20260816ubuntu0.22.04.2.tar.xz	273628	a3a49e1d2d09a087df65a3bec32ec4e3c206d35f0891764fb0927d795c449a13	https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/ca-certificates/20260816ubuntu0.22.04.2/ca-certificates_20260816ubuntu0.22.04.2.tar.xz
 curl	7.81.0-1ubuntu1.30	curl_7.81.0-1ubuntu1.30.dsc	3187	bfc41fccc801420780f83c96c611387650aebf13dbde617d90ece1d5dcb88ae1	https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/curl/7.81.0-1ubuntu1.30/curl_7.81.0-1ubuntu1.30.dsc
@@ -412,3 +403,14 @@ python3.10	3.10.12-1~22.04.18	python3.10_3.10.12-1~22.04.18.dsc	3715	d6f8ee5af87
 python3.10	3.10.12-1~22.04.18	python3.10_3.10.12-1~22.04.18.debian.tar.xz	298684	e3d6ff53ff1417790cb269c24a6dca21155e3f86afb4fdf93d985e027119ea08	https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/python3.10/3.10.12-1~22.04.18/python3.10_3.10.12-1~22.04.18.debian.tar.xz
 sqlite3	3.37.2-2ubuntu0.8	sqlite3_3.37.2-2ubuntu0.8.dsc	2602	637d981e996fec129c8b902c36b87910f8b0e6303ff9e00dcb5918df5c54ca78	https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/sqlite3/3.37.2-2ubuntu0.8/sqlite3_3.37.2-2ubuntu0.8.dsc
 sqlite3	3.37.2-2ubuntu0.8	sqlite3_3.37.2-2ubuntu0.8.debian.tar.xz	36152	6cf7d3db197bd5e76c81876e3a4536c75a322cdbb1c8d6cffc507de5adceb969	https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/sqlite3/3.37.2-2ubuntu0.8/sqlite3_3.37.2-2ubuntu0.8.debian.tar.xz
+curl	7.81.0-1ubuntu1.30	curl_7.81.0.orig.tar.gz	4188040	ac8e1087711084548d788ef18b9b732c8de887457b81f616fc681d1044b32f98	http://archive.ubuntu.com/ubuntu/pool/main/c/curl/curl_7.81.0.orig.tar.gz
+curl	7.81.0-1ubuntu1.30	curl_7.81.0.orig.tar.gz.asc	488	e0f0053bef0afd5c8bed7973f94f92a731c91b9152d64ce9c55fd3bb633aa735	http://archive.ubuntu.com/ubuntu/pool/main/c/curl/curl_7.81.0.orig.tar.gz.asc
+cyrus-sasl2	2.1.27+dfsg2-3ubuntu1.2	cyrus-sasl2_2.1.27+dfsg2.orig.tar.xz	829892	f3d90671718e7dc1d46db7ccbad548d60ffe1edd1e9a620e5d3b779e6a0a9326	http://archive.ubuntu.com/ubuntu/pool/main/c/cyrus-sasl2/cyrus-sasl2_2.1.27+dfsg2.orig.tar.xz
+expat	2.4.7-1ubuntu0.9	expat_2.4.7.orig.tar.gz	8316374	ddc1111651cdd4095b67c9d9ed46babfb8fb64843d89ff785399f5739b84867b	http://archive.ubuntu.com/ubuntu/pool/main/e/expat/expat_2.4.7.orig.tar.gz
+libssh	0.9.6-2ubuntu0.22.04.8	libssh_0.9.6.orig.tar.xz	1053056	86bcf885bd9b80466fe0e05453c58b877df61afa8ba947a58c356d7f0fab829b	http://archive.ubuntu.com/ubuntu/pool/main/libs/libssh/libssh_0.9.6.orig.tar.xz
+libssh	0.9.6-2ubuntu0.22.04.8	libssh_0.9.6.orig.tar.xz.asc	833	050d4e532a614c20b4830ebc210bb28acee2ed458e694c8aedfe2ab152688298	http://archive.ubuntu.com/ubuntu/pool/main/libs/libssh/libssh_0.9.6.orig.tar.xz.asc
+nghttp2	1.43.0-1ubuntu0.4	nghttp2_1.43.0.orig.tar.bz2	4521786	556f24653397c71ebb8270b3c5e5507f0893e6eac2c6eeda6be2ecf6e1f50f62	http://archive.ubuntu.com/ubuntu/pool/main/n/nghttp2/nghttp2_1.43.0.orig.tar.bz2
+openssl	3.0.2-0ubuntu1.30	openssl_3.0.2.orig.tar.gz	15038141	98e91ccead4d4756ae3c9cde5e09191a8e586d9f4d50838e7ec09d6411dfdb63	http://archive.ubuntu.com/ubuntu/pool/main/o/openssl/openssl_3.0.2.orig.tar.gz
+python3.10	3.10.12-1~22.04.18	python3.10_3.10.12.orig.tar.xz	19654836	afb74bf19130e7a47d10312c8f5e784f24e0527981eab68e20546cfb865830b8	http://archive.ubuntu.com/ubuntu/pool/main/p/python3.10/python3.10_3.10.12.orig.tar.xz
+sqlite3	3.37.2-2ubuntu0.8	sqlite3_3.37.2.orig-www.tar.xz	5694016	63dbd1c7abab37ec5beed22dae75bac048efead0f19aa5cad49b4bd690335ebd	http://archive.ubuntu.com/ubuntu/pool/main/s/sqlite3/sqlite3_3.37.2.orig-www.tar.xz
+sqlite3	3.37.2-2ubuntu0.8	sqlite3_3.37.2.orig.tar.xz	7623768	3157723da779963f7887f29de12289a4890f0c18eb17b570aa2c8d2c96d31d6f	http://archive.ubuntu.com/ubuntu/pool/main/s/sqlite3/sqlite3_3.37.2.orig.tar.xz
